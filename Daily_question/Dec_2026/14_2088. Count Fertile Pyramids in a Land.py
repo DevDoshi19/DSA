@@ -11,7 +11,8 @@ class Solution:
 
                 for j in range(1, len(grid[0])-1):
                 
-                    if curr_row[j] == 0: continue
+                    if curr_row[j] == 0: 
+                        continue
 
                     curr_row[j] = min(prev_row[j-1:j+2])
                     ans+= curr_row[j]
